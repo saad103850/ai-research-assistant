@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Environment Variables and Secrets
+.env
+.env.*
+
+# Generated Reports
+research_report.md
+
+# Temporary Files
+*.log
+*.tmp
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Model Files
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Cache
+.cache/
